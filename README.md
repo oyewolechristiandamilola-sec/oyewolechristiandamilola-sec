@@ -20,9 +20,9 @@ I am a graduate of Electrical and Electronics Engineering with a profound intere
 
 ### 🧪 Featured Projects & Labs
 
-<!--* **[`baseline_soc_detector`](https://github.com/YOUR_USERNAME/baseline_soc_detector)** *(In Progress)*
+* **[`baseline_soc_detector`](https://github.com/YOUR_USERNAME/baseline_soc_detector)** *(In Progress)*
   A baseline-driven SOC anomaly detector in Python designed to integrate with Wazuh Manager and Wazuh Indexer, focused on spotting Living-off-the-Land (LotL) activity that blends into normal network behavior.
-* **[`ServerGuard Pro`](https://github.com/YOUR_USERNAME/ServerGuard-Pro)**
+<!--* **[`ServerGuard Pro`](https://github.com/YOUR_USERNAME/ServerGuard-Pro)**
   A modular Python security diagnostic suite (`auditor.py`, `log_parser.py`, `reporter.py`, `notifier.py`) featuring automated Telegram webhook alerts and HTML, JSON, and CSV reporting.
 * **[`Wazuh Correlation Engines`](https://github.com/YOUR_USERNAME/YOUR_REPO)**
   Two Python correlation engines interfacing with the local Wazuh API to detect repeated local account-management sequences and service state changes within 10-minute windows.
